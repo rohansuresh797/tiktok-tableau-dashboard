@@ -86,6 +86,6 @@ This project investigates patterns in TikTok video performance, focusing on the 
 ## 👤 Author
 
 **Rohan Suresh**  
-📬 GitHub: [@rohansuresh19](https://github.com/rohansuresh19)
+📬 GitHub: https://github.com/rohansuresh797
 
 ---
